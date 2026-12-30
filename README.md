@@ -12,3 +12,5 @@ To implement this project we have designed following modules
 3)	Analyse Data for Security: using this module we will analyse all records to identify those values which are above in normal range and will detect those values as security breach or attack
 4)	Visualize Normal & Attack Records: using this module we will plot number of normal and attack records found in dataset
 
+Find the detailed project report and screenshots in the SCREENS.docx
+
